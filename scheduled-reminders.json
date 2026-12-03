@@ -616,20 +616,6 @@
       "completedAt": null,
       "firstSeenAt": "2026-09-03T18:01:30.787Z"
     },
-    "5e70bb5222d5172a6977cf0db6eb0b65": {
-      "task": "Connect CR to Claude's MCP (see shared chat link)",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-03",
-      "due_date": "2026-09-09",
-      "message_ts": "1788465161.147469",
-      "source_message": "@Mark 'Morpheus' Manaog please try to connect CR to Claude's mcp - see chat https://claude.ai/share/4763e31e",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1788465161.147469",
-      "completed": true,
-      "completedAt": "2026-09-04T14:01:38.522Z",
-      "firstSeenAt": "2026-09-03T20:45:26.240Z"
-    },
     "860992d92d13dae83fa8a27d00461610": {
       "task": "Create automations/workflows for the trial reminder campaign",
       "assignee_name": "Mark 'Morpheus' Manaog",
@@ -18735,5 +18721,5 @@
     "1795199044.665449": true
   },
   "lastWeeklySummaryDate": "2026-W48",
-  "lastRun": "2026-12-03T06:15:27.030Z"
+  "lastRun": "2026-12-03T18:01:37.041Z"
 }
