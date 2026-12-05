@@ -1217,6 +1217,20 @@
       "completed": false,
       "completedAt": null,
       "firstSeenAt": "2026-11-20T23:52:29.696Z"
+    },
+    "89f8e777897f299a640a48b6489abb66": {
+      "task": "Fix zoom issue (linked in message)",
+      "assignee_name": "Mark 'Morpheus' Manaog",
+      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
+      "assigned_date": "2026-12-04",
+      "due_date": "2026-12-07",
+      "message_ts": "1796416320.552549",
+      "source_message": "@Mark 'Morpheus' Manaog please fix this zoom issue https://dovetail-mktg.slack.com/archives/C09QKLYJVN0",
+      "assigneeId": "U023F61R16F",
+      "messageTs": "1796416320.552549",
+      "completed": false,
+      "completedAt": null,
+      "firstSeenAt": "2026-12-05T00:45:15.125Z"
     }
   },
   "scheduled": {
@@ -9249,6 +9263,237 @@
       "task": "Handle CR LB user tagging",
       "assignee": "Christle 'Knows All' Ochigue",
       "reminderDate": "2026-12-20"
+    },
+    "89f8e777897f299a640a48b6489abb66|midpoint|2026-12-05": {
+      "scheduledAt": "2026-12-05T00:45:16.093Z",
+      "type": "midpoint",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-05"
+    },
+    "89f8e777897f299a640a48b6489abb66|nag|2026-12-06": {
+      "scheduledAt": "2026-12-05T00:45:17.024Z",
+      "type": "nag",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-06"
+    },
+    "89f8e777897f299a640a48b6489abb66|due|2026-12-07": {
+      "scheduledAt": "2026-12-05T00:45:17.960Z",
+      "type": "due",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-07"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-08": {
+      "scheduledAt": "2026-12-05T00:45:18.891Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-08"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-09": {
+      "scheduledAt": "2026-12-05T00:45:19.831Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-09"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-10": {
+      "scheduledAt": "2026-12-05T00:45:20.760Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-10"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-11": {
+      "scheduledAt": "2026-12-05T00:45:21.652Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-11"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-12": {
+      "scheduledAt": "2026-12-05T00:45:22.572Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-12"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-13": {
+      "scheduledAt": "2026-12-05T00:45:23.479Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-13"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-14": {
+      "scheduledAt": "2026-12-05T00:45:24.383Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-14"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-15": {
+      "scheduledAt": "2026-12-05T00:45:25.272Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-15"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-16": {
+      "scheduledAt": "2026-12-05T00:45:26.186Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-16"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-17": {
+      "scheduledAt": "2026-12-05T00:45:27.076Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-17"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-18": {
+      "scheduledAt": "2026-12-05T00:45:27.964Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-18"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-19": {
+      "scheduledAt": "2026-12-05T00:45:28.861Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-19"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-20": {
+      "scheduledAt": "2026-12-05T00:45:29.801Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-20"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-21": {
+      "scheduledAt": "2026-12-05T00:45:30.702Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-21"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-22": {
+      "scheduledAt": "2026-12-05T00:45:31.629Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-22"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-23": {
+      "scheduledAt": "2026-12-05T00:45:32.539Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-23"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-24": {
+      "scheduledAt": "2026-12-05T00:45:33.454Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-24"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-25": {
+      "scheduledAt": "2026-12-05T00:45:34.352Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-25"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-26": {
+      "scheduledAt": "2026-12-05T00:45:35.259Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-26"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-27": {
+      "scheduledAt": "2026-12-05T00:45:36.378Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-27"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-28": {
+      "scheduledAt": "2026-12-05T00:45:37.290Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-28"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-29": {
+      "scheduledAt": "2026-12-05T00:45:38.230Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-29"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-30": {
+      "scheduledAt": "2026-12-05T00:45:39.142Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-30"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2026-12-31": {
+      "scheduledAt": "2026-12-05T00:45:40.049Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-31"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2027-01-01": {
+      "scheduledAt": "2026-12-05T00:45:40.971Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-01"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2027-01-02": {
+      "scheduledAt": "2026-12-05T00:45:41.874Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-02"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2027-01-03": {
+      "scheduledAt": "2026-12-05T00:45:42.771Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-03"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2027-01-04": {
+      "scheduledAt": "2026-12-05T00:45:43.670Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-04"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2027-01-05": {
+      "scheduledAt": "2026-12-05T00:45:44.573Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-05"
+    },
+    "89f8e777897f299a640a48b6489abb66|overdue|2027-01-06": {
+      "scheduledAt": "2026-12-05T00:45:45.463Z",
+      "type": "overdue",
+      "task": "Fix zoom issue (linked in message)",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-06"
     }
   },
   "scheduledMessageIds": {
@@ -18248,6 +18493,404 @@
         "channel": "C08R493ESAJ",
         "messageId": "Q0CKM8EHTT7"
       }
+    ],
+    "89f8e777897f299a640a48b6489abb66": [
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPSGR5H17"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPNMAMFRU"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPNMAHL78"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPSGRBY9X"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPKBRN3GV"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPQEND4JE"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPKBRV8KF"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPJDE5KKM"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPUBMKKS8"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPSGRE15F"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPKBRTNJZ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPSGRDHTK"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPKBRK00M"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPNMB4F7Y"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CP992K5V5"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CQK1M2F16"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CP991UKB9"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPQENRLRG"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPNMBCJAJ"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CP992D0KZ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPSGRPAV7"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CQK1MF8RE"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPKBSJT2R"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPUBNB8MS"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CQK1MJ16C"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPQENQ76E"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPQENQE8J"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CP9922W79"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPQEP8QEN"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPKBS03BP"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPJDEP75Z"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPUBNB1QC"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CP9926C4F"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPJDE82P5"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPKBSV5EH"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPQEP0LNN"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPQEPS5V0"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPSGS9U6M"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CQK1MQLD6"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CP992T44F"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPQEPAQ2W"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CP99283P1"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPKBT79HB"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPNMCB886"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CQK1N2MKJ"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPQEPQ9NE"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CP993E0G7"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CP9937N6T"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPSGSJTCH"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPUBP2K6G"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPUBNUF9S"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPKBSVAF7"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPKBT7XKP"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPSGT4J1X"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPQEMK3MG"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPUBP4Y6Q"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPSGT1NGZ"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CQK1NFDEC"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPUBPC6LU"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPUBP431S"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPKBTLJ05"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPSGT0ALR"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPQEQ29QA"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPKBTJEJ1"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPJDFB259"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPQEQ1A66"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CP993MA9M"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPSGSMGEM"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPJDFBZGT"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPJDF4GE7"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CQK1P47H6"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPUBQ5GN8"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CQK1P04KS"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPKBTUYBF"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPUBPRZPW"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPNMD3MB8"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CQK1NUV96"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPUBPJ6JG"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPUBJ2YCC"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CP9943JS3"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPJDFDM2P"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPNMD4Y78"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CP9946TBR"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPNMD4NQ6"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPJDFUYM9"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPNMD0ZFG"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPSGTU6UR"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPSGTPD97"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPUBPTVPE"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CQK1M5PHN"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPJDG4REF"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPKBU5DE1"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CQK1PL00Y"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CPJDG2V51"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPJDFSUTV"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPSGU9WSD"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CP993V9FH"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CPSGUJQSD"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CPNMDEXE2"
+      }
     ]
   },
   "processedMessageTs": {
@@ -18487,8 +19130,9 @@
     "1792182200.161599": true,
     "1792599511.848259": true,
     "1792594747.068809": true,
-    "1795199044.665449": true
+    "1795199044.665449": true,
+    "1796416320.552549": true
   },
   "lastWeeklySummaryDate": "2026-W49",
-  "lastRun": "2026-12-04T18:01:31.847Z"
+  "lastRun": "2026-12-05T00:45:45.464Z"
 }
