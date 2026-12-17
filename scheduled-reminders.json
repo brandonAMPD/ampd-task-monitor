@@ -504,20 +504,6 @@
       "completedAt": null,
       "firstSeenAt": "2026-09-09T18:03:24.474Z"
     },
-    "32329e63d4bc93fd58d2b8f666212e60": {
-      "task": "Complete task linked in Slack message",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-10",
-      "due_date": "2026-09-10",
-      "message_ts": "1789077586.343019",
-      "source_message": "@Mark 'Morpheus' Manaog could you help us complete this https://dovetail-mktg.slack.com/archives/C07",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1789077586.343019",
-      "completed": true,
-      "completedAt": "2026-09-18T18:01:26.953Z",
-      "firstSeenAt": "2026-09-11T06:01:57.296Z"
-    },
     "57c361c7ff3fbbfbd310823e4b986b99": {
       "task": "Setup onboarding call automation in Skool using the provided calendar link",
       "assignee_name": "Chrissy Robertson",
@@ -15756,5 +15742,5 @@
     "1796416320.552549": true
   },
   "lastWeeklySummaryDate": "2026-W50",
-  "lastRun": "2026-12-17T18:01:38.643Z"
+  "lastRun": "2026-12-17T21:54:14.737Z"
 }
