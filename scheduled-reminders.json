@@ -378,20 +378,6 @@
       "completedAt": null,
       "firstSeenAt": "2026-08-09T06:01:36.315Z"
     },
-    "3363ecfe2dc9dea481891ed39d5b99d8": {
-      "task": "Update all new leads, purchases, bookings for sales/marketing in channel; priority: new AW funnel (purchases, demo bookings, onboarding books)",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-08-12",
-      "due_date": "2026-08-18",
-      "message_ts": "1786559510.859279",
-      "source_message": "@Mark 'Morpheus' Manaog in the #C02AJ3AHHR6 channel please update all new leads, purchases, booking",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1786559510.859279",
-      "completed": true,
-      "completedAt": "2026-09-18T14:01:13.490Z",
-      "firstSeenAt": "2026-08-12T19:05:58.064Z"
-    },
     "13e3dedf084cafeda176fdea89d61647": {
       "task": "Set up spam filtering system in Gmail",
       "assignee_name": "Mark 'Morpheus' Manaog",
@@ -476,20 +462,6 @@
       "completedAt": "2026-11-20T23:49:26.076Z",
       "firstSeenAt": "2026-08-29T01:34:43.196Z"
     },
-    "e52cff1804b0b3e555a05f56863935ae": {
-      "task": "Fix privacy policy issue/limitations for AW leadforms",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-02",
-      "due_date": "2026-09-03",
-      "message_ts": "1788365191.815559",
-      "source_message": "@Mark 'Morpheus' Manaog fix privacy policy issue/limiations for AW leadforms https://dovetail-mktg.s",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1788365191.815559",
-      "completed": true,
-      "completedAt": "2026-09-18T14:01:39.067Z",
-      "firstSeenAt": "2026-09-02T18:01:46.669Z"
-    },
     "119a129679601afcbe296e6e302e5a3c": {
       "task": "Update Brandon and Joma on UTM / downstream conversion tracking of activities from AW leadform leads",
       "assignee_name": "Mark 'Morpheus' Manaog",
@@ -504,20 +476,6 @@
       "completedAt": null,
       "firstSeenAt": "2026-09-03T18:01:30.787Z"
     },
-    "860992d92d13dae83fa8a27d00461610": {
-      "task": "Create automations/workflows for the trial reminder campaign",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-04",
-      "due_date": "2026-09-08",
-      "message_ts": "1788545499.717249",
-      "source_message": "@Mark 'Morpheus' Manaog create the needed automations / workflows for the trial reminder https://dovetail-mktg.",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1788545499.717249",
-      "completed": true,
-      "completedAt": "2026-09-18T14:02:02.014Z",
-      "firstSeenAt": "2026-09-04T20:32:27.660Z"
-    },
     "3c303439e3f7e42c09f4367d99db62a2": {
       "task": "Setup AW agreement reminder for manually launched agreements (Starter & Core packages)",
       "assignee_name": "Mark 'Morpheus' Manaog",
@@ -531,20 +489,6 @@
       "completed": true,
       "completedAt": "2026-09-23T18:01:18.791Z",
       "firstSeenAt": "2026-09-08T20:55:32.549Z"
-    },
-    "58e9ce43500e0587931012a22c2cf8ac": {
-      "task": "Create workflow and alert automation for failed AW payments per linked doc",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-08",
-      "due_date": "2026-09-18",
-      "message_ts": "1788907320.490489",
-      "source_message": "@Mark 'Morpheus' Manaog please create this workflow and alert automation for failed AW payments https://d",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1788907320.490489",
-      "completed": true,
-      "completedAt": "2026-09-18T14:02:26.755Z",
-      "firstSeenAt": "2026-09-09T06:01:47.543Z"
     },
     "537ff68dd13933b954133b2d1271baa8": {
       "task": "Record a straight-forward demo guide on how to do the calendar fixes",
@@ -657,20 +601,6 @@
       "completed": true,
       "completedAt": "2026-09-29T18:02:02.401Z",
       "firstSeenAt": "2026-09-17T18:02:07.379Z"
-    },
-    "53ad32fed39cb28ac2812d54ee14f0ad": {
-      "task": "Move Jimmy's task reminders to his new FD channel (Megan's old channel)",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-17",
-      "due_date": "2026-09-21",
-      "message_ts": "1789676979.253129",
-      "source_message": "@Mark 'Morpheus' Manaog move Jimmy's task reminders to his new FD channel by Monday (Megan's old chann",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1789676979.253129",
-      "completed": true,
-      "completedAt": "2026-09-18T14:03:47.872Z",
-      "firstSeenAt": "2026-09-17T21:07:29.050Z"
     },
     "3e0a7569d66efec35c4c25dac7999f64": {
       "task": "Finish tech setup part of CR campaign after Christle is done",
@@ -15826,5 +15756,5 @@
     "1796416320.552549": true
   },
   "lastWeeklySummaryDate": "2026-W50",
-  "lastRun": "2026-12-17T12:23:18.681Z"
+  "lastRun": "2026-12-17T18:01:38.643Z"
 }
