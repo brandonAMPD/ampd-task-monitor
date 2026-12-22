@@ -546,20 +546,6 @@
       "completedAt": null,
       "firstSeenAt": "2026-09-15T18:01:37.133Z"
     },
-    "c7b326c294663ab4df36f594501c98ff": {
-      "task": "Review sending join questions on Skool back to the CRM contact so we know what they said when they joined",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-17",
-      "due_date": "2026-09-22",
-      "message_ts": "1789660133.202589",
-      "source_message": "@Mark 'Morpheus' Manaog review sending join questions on Skool back to the CRM contact so we know what they",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1789660133.202589",
-      "completed": true,
-      "completedAt": "2026-09-23T10:47:26.509Z",
-      "firstSeenAt": "2026-09-17T18:02:07.121Z"
-    },
     "c66f205276c819b804580babe11d0fcb": {
       "task": "Finalize CRM demo updated format (A-Z lead flow)",
       "assignee_name": "U0BLTLN1Q0K",
@@ -587,48 +573,6 @@
       "completed": true,
       "completedAt": "2026-09-29T18:02:02.401Z",
       "firstSeenAt": "2026-09-17T18:02:07.379Z"
-    },
-    "3e0a7569d66efec35c4c25dac7999f64": {
-      "task": "Finish tech setup part of CR campaign after Christle is done",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-21",
-      "due_date": "2026-09-25",
-      "message_ts": "1790023772.562959",
-      "source_message": "@Mark 'Morpheus' Manaog finish the tech setup part of this CR campaign when Christle is done https://dove",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1790023772.562959",
-      "completed": true,
-      "completedAt": "2026-09-23T10:48:06.691Z",
-      "firstSeenAt": "2026-09-21T21:50:44.570Z"
-    },
-    "8f9c091df46ccb140a6073a9ec41f3bb": {
-      "task": "Complete tech build out portion of campaign after Christle is done",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-21",
-      "due_date": "2026-09-24",
-      "message_ts": "1790022189.849589",
-      "source_message": "@Mark 'Morpheus' Manaog please complete the tech build out portion of this campaign after Christle is done",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1790022189.849589",
-      "completed": true,
-      "completedAt": "2026-09-23T10:48:45.003Z",
-      "firstSeenAt": "2026-09-21T21:50:44.821Z"
-    },
-    "3188cec670ea66533a88464403d8567b": {
-      "task": "Finish tech build components of campaign after Christle's build task",
-      "assignee_name": "Mark 'Morpheus' Manaog",
-      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
-      "assigned_date": "2026-09-21",
-      "due_date": "2026-09-24",
-      "message_ts": "1790021507.072589",
-      "source_message": "@Mark 'Morpheus' Manaog please finish the tech build components of this campaign build task assigned to Chr",
-      "assigneeId": "U023F61R16F",
-      "messageTs": "1790021507.072589",
-      "completed": true,
-      "completedAt": "2026-09-23T10:49:46.858Z",
-      "firstSeenAt": "2026-09-21T21:50:45.054Z"
     },
     "d1cf24bd205c9976dfc38da02ba62d2c": {
       "task": "Ensure all public sales calendars have reminders set for ALL attendees",
@@ -14895,5 +14839,5 @@
     "1797887721.993019": true
   },
   "lastWeeklySummaryDate": "2026-W51",
-  "lastRun": "2026-12-22T06:01:51.561Z"
+  "lastRun": "2026-12-22T13:30:03.260Z"
 }
