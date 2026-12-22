@@ -616,20 +616,6 @@
       "completedAt": "2026-09-23T10:48:45.003Z",
       "firstSeenAt": "2026-09-21T21:50:44.821Z"
     },
-    "cf509c33349c01ed59c3328100ce5bca": {
-      "task": "Build GHL campaign and notify Mark when done to finish tech components",
-      "assignee_name": "Christle 'Knows All' Ochigue",
-      "assignee_slack_mention": "@Christle 'Knows All' Ochigue",
-      "assigned_date": "2026-09-21",
-      "due_date": "2026-09-24",
-      "message_ts": "1790022164.712759",
-      "source_message": "@Christle 'Knows All' Ochigue please build this GHL campaign out and let Mark know when done to finish the t",
-      "assigneeId": "UMCPG3D8A",
-      "messageTs": "1790022164.712759",
-      "completed": true,
-      "completedAt": "2026-09-22T18:01:44.430Z",
-      "firstSeenAt": "2026-09-21T21:50:44.933Z"
-    },
     "3188cec670ea66533a88464403d8567b": {
       "task": "Finish tech build components of campaign after Christle's build task",
       "assignee_name": "Mark 'Morpheus' Manaog",
@@ -951,16 +937,37 @@
       "completed": false,
       "completedAt": null,
       "firstSeenAt": "2026-12-05T00:45:15.125Z"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca": {
+      "task": "Complete automation build out for the ambassadors",
+      "assignee_name": "Mark 'Morpheus' Manaog",
+      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
+      "assigned_date": "2026-12-21",
+      "due_date": "2026-12-23",
+      "message_ts": "1797895511.179949",
+      "source_message": "@Mark 'Morpheus' Manaog please try to complete this automation build out for the ambassadors by this",
+      "assigneeId": "U023F61R16F",
+      "messageTs": "1797895511.179949",
+      "completed": false,
+      "completedAt": null,
+      "firstSeenAt": "2026-12-22T00:13:26.316Z"
+    },
+    "bade0d4269a5828d8b2872244883afca": {
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee_name": "Mark 'Morpheus' Manaog",
+      "assignee_slack_mention": "@Mark 'Morpheus' Manaog",
+      "assigned_date": "2026-12-21",
+      "due_date": "2026-12-28",
+      "message_ts": "1797887721.993019",
+      "source_message": "@Mark 'Morpheus' Manaog please implement the auto signed MG ambassador agreement to ghl workflow https",
+      "assigneeId": "U023F61R16F",
+      "messageTs": "1797887721.993019",
+      "completed": false,
+      "completedAt": null,
+      "firstSeenAt": "2026-12-22T00:13:26.378Z"
     }
   },
   "scheduled": {
-    "3e9a1ef50709335edc8af2aec65b9dca|followup|2026-09-29": {
-      "scheduledAt": "2026-09-22T21:03:39.363Z",
-      "type": "followup",
-      "task": "Review linked message/content",
-      "assignee": "Christle 'Knows All' Ochigue",
-      "reminderDate": "2026-09-29"
-    },
     "d4d060efa14aec692ec9e6ac0708a584|nag|2026-09-23": {
       "scheduledAt": "2026-09-23T18:02:13.204Z",
       "type": "nag",
@@ -4350,6 +4357,468 @@
       "task": "Fix zoom issue (linked in message)",
       "assignee": "Mark 'Morpheus' Manaog",
       "reminderDate": "2027-01-06"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|nag|2026-12-22": {
+      "scheduledAt": "2026-12-22T00:13:27.287Z",
+      "type": "nag",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-22"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|due|2026-12-23": {
+      "scheduledAt": "2026-12-22T00:13:27.937Z",
+      "type": "due",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-23"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-24": {
+      "scheduledAt": "2026-12-22T00:13:28.568Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-24"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-25": {
+      "scheduledAt": "2026-12-22T00:13:29.194Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-25"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-26": {
+      "scheduledAt": "2026-12-22T00:13:29.840Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-26"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-27": {
+      "scheduledAt": "2026-12-22T00:13:30.473Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-27"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-28": {
+      "scheduledAt": "2026-12-22T00:13:31.107Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-28"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-29": {
+      "scheduledAt": "2026-12-22T00:13:31.750Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-29"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-30": {
+      "scheduledAt": "2026-12-22T00:13:32.369Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-30"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2026-12-31": {
+      "scheduledAt": "2026-12-22T00:13:32.995Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-31"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-01": {
+      "scheduledAt": "2026-12-22T00:13:33.641Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-01"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-02": {
+      "scheduledAt": "2026-12-22T00:13:34.294Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-02"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-03": {
+      "scheduledAt": "2026-12-22T00:13:34.981Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-03"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-04": {
+      "scheduledAt": "2026-12-22T00:13:35.626Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-04"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-05": {
+      "scheduledAt": "2026-12-22T00:13:36.271Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-05"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-06": {
+      "scheduledAt": "2026-12-22T00:13:36.943Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-06"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-07": {
+      "scheduledAt": "2026-12-22T00:13:37.621Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-07"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-08": {
+      "scheduledAt": "2026-12-22T00:13:38.266Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-08"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-09": {
+      "scheduledAt": "2026-12-22T00:13:38.886Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-09"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-10": {
+      "scheduledAt": "2026-12-22T00:13:39.519Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-10"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-11": {
+      "scheduledAt": "2026-12-22T00:13:40.173Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-11"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-12": {
+      "scheduledAt": "2026-12-22T00:13:40.804Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-12"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-13": {
+      "scheduledAt": "2026-12-22T00:13:41.480Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-13"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-14": {
+      "scheduledAt": "2026-12-22T00:13:42.112Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-14"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-15": {
+      "scheduledAt": "2026-12-22T00:13:42.756Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-15"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-16": {
+      "scheduledAt": "2026-12-22T00:13:43.402Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-16"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-17": {
+      "scheduledAt": "2026-12-22T00:13:44.034Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-17"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-18": {
+      "scheduledAt": "2026-12-22T00:13:44.682Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-18"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-19": {
+      "scheduledAt": "2026-12-22T00:13:45.333Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-19"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-20": {
+      "scheduledAt": "2026-12-22T00:13:45.982Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-20"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-21": {
+      "scheduledAt": "2026-12-22T00:13:46.627Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-21"
+    },
+    "bdb097390f4ed98c11c7197f2519d2ca|overdue|2027-01-22": {
+      "scheduledAt": "2026-12-22T00:13:47.257Z",
+      "type": "overdue",
+      "task": "Complete automation build out for the ambassadors",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-22"
+    },
+    "bade0d4269a5828d8b2872244883afca|midpoint|2026-12-24": {
+      "scheduledAt": "2026-12-22T00:13:47.884Z",
+      "type": "midpoint",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-24"
+    },
+    "bade0d4269a5828d8b2872244883afca|nag|2026-12-26": {
+      "scheduledAt": "2026-12-22T00:13:48.589Z",
+      "type": "nag",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-26"
+    },
+    "bade0d4269a5828d8b2872244883afca|nag|2026-12-27": {
+      "scheduledAt": "2026-12-22T00:13:49.209Z",
+      "type": "nag",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-27"
+    },
+    "bade0d4269a5828d8b2872244883afca|due|2026-12-28": {
+      "scheduledAt": "2026-12-22T00:13:49.853Z",
+      "type": "due",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-28"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2026-12-29": {
+      "scheduledAt": "2026-12-22T00:13:50.533Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-29"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2026-12-30": {
+      "scheduledAt": "2026-12-22T00:13:51.174Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-30"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2026-12-31": {
+      "scheduledAt": "2026-12-22T00:13:51.812Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2026-12-31"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-01": {
+      "scheduledAt": "2026-12-22T00:13:52.438Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-01"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-02": {
+      "scheduledAt": "2026-12-22T00:13:53.063Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-02"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-03": {
+      "scheduledAt": "2026-12-22T00:13:53.716Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-03"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-04": {
+      "scheduledAt": "2026-12-22T00:13:54.344Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-04"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-05": {
+      "scheduledAt": "2026-12-22T00:13:54.991Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-05"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-06": {
+      "scheduledAt": "2026-12-22T00:13:55.633Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-06"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-07": {
+      "scheduledAt": "2026-12-22T00:13:56.275Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-07"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-08": {
+      "scheduledAt": "2026-12-22T00:13:56.909Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-08"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-09": {
+      "scheduledAt": "2026-12-22T00:13:57.544Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-09"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-10": {
+      "scheduledAt": "2026-12-22T00:13:58.193Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-10"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-11": {
+      "scheduledAt": "2026-12-22T00:13:58.881Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-11"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-12": {
+      "scheduledAt": "2026-12-22T00:13:59.512Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-12"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-13": {
+      "scheduledAt": "2026-12-22T00:14:00.174Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-13"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-14": {
+      "scheduledAt": "2026-12-22T00:14:00.826Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-14"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-15": {
+      "scheduledAt": "2026-12-22T00:14:02.058Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-15"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-16": {
+      "scheduledAt": "2026-12-22T00:14:02.696Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-16"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-17": {
+      "scheduledAt": "2026-12-22T00:14:03.338Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-17"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-18": {
+      "scheduledAt": "2026-12-22T00:14:03.962Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-18"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-19": {
+      "scheduledAt": "2026-12-22T00:14:04.629Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-19"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-20": {
+      "scheduledAt": "2026-12-22T00:14:05.269Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-20"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-21": {
+      "scheduledAt": "2026-12-22T00:14:05.891Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-21"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-22": {
+      "scheduledAt": "2026-12-22T00:14:06.536Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-22"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-23": {
+      "scheduledAt": "2026-12-22T00:14:07.161Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-23"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-24": {
+      "scheduledAt": "2026-12-22T00:14:07.997Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-24"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-25": {
+      "scheduledAt": "2026-12-22T00:14:08.962Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-25"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-26": {
+      "scheduledAt": "2026-12-22T00:14:09.612Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-26"
+    },
+    "bade0d4269a5828d8b2872244883afca|overdue|2027-01-27": {
+      "scheduledAt": "2026-12-22T00:14:10.266Z",
+      "type": "overdue",
+      "task": "Implement the auto signed MG ambassador agreement to GHL workflow",
+      "assignee": "Mark 'Morpheus' Manaog",
+      "reminderDate": "2027-01-27"
     }
   },
   "scheduledMessageIds": {
@@ -13385,6 +13854,802 @@
         "channel": "C05JGF817H6",
         "messageId": "Q0CPNMDEXE2"
       }
+    ],
+    "bdb097390f4ed98c11c7197f2519d2ca": [
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUSU2KX1A"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUH0VT7B5"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHU7UMGD"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JE2MBJ"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR44KTK3"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JE8XR6"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH0WL0F5"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHU84FRB"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RL9LS3"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RKU3K9"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUH0X1XQB"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR44K8TB"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP24MMMG"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JDUG9W"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUM8H1UMC"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JDTGQY"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP24F42W"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHU83021"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH0WBX1R"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RL9BGF"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RLAZU7"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RLC90F"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JEFX4G"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHU8AEER"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUSU3BC7N"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR45AHEV"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RLSS87"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JEJ1UY"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR44KEEM"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHU8PS8M"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUM8HHFJS"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR45CFH7"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHU8JKDK"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUSU3A876"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RLH08P"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUSU3TF0C"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP25DQFL"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8HJJAJ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUH0X9N59"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR45LLAD"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP258K9Q"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RLN3D5"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR45A909"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP25R1K4"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JEUUE4"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JF4EUQ"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU3HN68"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR45HFCH"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUM8HR31U"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR45AS81"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP25C69Y"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JEQSBS"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP262FBL"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR45G8AD"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RLQVFZ"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JF7MUG"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03J9MDQQ"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RLS77Z"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8J1ES2"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR45M6QZ"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JFJ5FA"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHU9B91B"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RM5SRM"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JF777A"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR45US65"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUSU3U2QL"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHU9G0MB"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP25UT8A"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR45SDJM"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR45TZRP"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JFETS4"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR4695SM"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHU95UQM"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUH0XHC7M"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR462UD7"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH0Y23JP"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RMHEAK"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR45UZJM"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHU9FBDK"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU4CYUC"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JFHUG0"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RMDT39"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU498BE"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP26374J"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP26CXEE"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8JNC0N"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUH0Y5ZMZ"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH0Y08N7"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHU9RGLV"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUH0Y841Z"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JFM3QQ"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP26RWDQ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JFTE9W"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JGCC0G"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUH0Y87R9"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR46M04R"
+      }
+    ],
+    "bade0d4269a5828d8b2872244883afca": [
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR46M6DP"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RN7CTZ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP273BBL"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHUA82BX"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU4SAJG"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR46LX9P"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JG1EJU"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8K7SFQ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JG4TCG"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHUA3J13"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JG7DA4"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP274R26"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUSU4SPN0"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP26NMRQ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUM8K99UN"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP26L1U2"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHUA536H"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR478B41"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUM8KAS94"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JG95EC"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP277L4A"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR46UW8H"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUH0YT6QK"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR46TRLH"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH0Z6J4B"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHUAFLVB"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUM8K3CGN"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP27BHPC"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR477BA5"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP275RPU"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUSU5K8TE"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR46QF7B"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RP5S3H"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR47JN5P"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU0SHSQ"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JH1LF2"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP27E42W"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RP4ZSB"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUSU5CY68"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP276P7C"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHUB6DPX"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHUALJ5B"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH0ZHEE7"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU5GYAY"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUSU5NLEQ"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RNU4S3"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR47AKHP"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR478YHF"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JH32JU"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU5PB9S"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JFQAE4"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHUANUQ5"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR483NN5"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP279VM0"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RP7RCP"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR480MEV"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUH0ZBMQT"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR47NHG9"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JH5N9E"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP27SCRY"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JHGRRN"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0D03JHPPLG"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHUAS0N9"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR486NSD"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHUBH3CM"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUM8LEBE2"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH0ZLTB5"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUSU6EV8U"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR4883FT"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP28EJ3C"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUHUB9RHT"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUR4871J5"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHUC34VB"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RPSYSK"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP28BVKL"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH104S75"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RPNP6K"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0D03JJ13T2"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUP286RFU"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8LRUNS"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RQ107R"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RQ1TPZ"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUP28K2EN"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP28DBM0"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0D03JJ4PCY"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8M4YB0"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHUC1N3X"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CU7RPJYET"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUH110FQB"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RQ6PCP"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHUC21RT"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8M74T0"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUP28AW6N"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUR48UUU9"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUM8M6478"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUHUCALCV"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUHUC1WUD"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CU7RQ2D6K"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CUH10J7R9"
+      },
+      {
+        "channel": "UMS39RAGP",
+        "messageId": "Q0CUH10MFS7"
+      },
+      {
+        "channel": "U023F61R16F",
+        "messageId": "Q0CUR494U3T"
+      },
+      {
+        "channel": "C05JGF817H6",
+        "messageId": "Q0CU7RQFXGF"
+      }
     ]
   },
   "processedMessageTs": {
@@ -13625,8 +14890,10 @@
     "1792599511.848259": true,
     "1792594747.068809": true,
     "1795199044.665449": true,
-    "1796416320.552549": true
+    "1796416320.552549": true,
+    "1797895511.179949": true,
+    "1797887721.993019": true
   },
   "lastWeeklySummaryDate": "2026-W51",
-  "lastRun": "2026-12-21T18:01:24.959Z"
+  "lastRun": "2026-12-22T00:14:10.273Z"
 }
