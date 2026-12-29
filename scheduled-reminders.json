@@ -378,20 +378,6 @@
       "completedAt": null,
       "firstSeenAt": "2026-08-20T06:02:41.274Z"
     },
-    "4f9ccf6e960b8b62b01846f5bb28c384": {
-      "task": "Fix the XYX issue in GHL",
-      "assignee_name": "Eddie 'Rockstar' Monarrez",
-      "assignee_slack_mention": "@Eddie 'Rockstar' Monarrez",
-      "assigned_date": "2026-08-21",
-      "due_date": "2026-10-01",
-      "message_ts": "1787327831.675519",
-      "source_message": "@Eddie 'Rockstar' Monarrez fix the XYX issue in GHL by Oct 1st.",
-      "assigneeId": "U02LFUG2WLR",
-      "messageTs": "1787327831.675519",
-      "completed": true,
-      "completedAt": "2026-09-30T18:01:23.565Z",
-      "firstSeenAt": "2026-08-21T18:01:20.718Z"
-    },
     "c0eb92cd99463fabba3bcd3cbcd04ce7": {
       "task": "Migrate campaign workflow details from Claude design used in demos to Lovable client training area",
       "assignee_name": "Josh 'The Ninja' Morales",
@@ -13254,5 +13240,5 @@
     "1797887721.993019": true
   },
   "lastWeeklySummaryDate": "2026-W52",
-  "lastRun": "2026-12-29T14:33:57.188Z"
+  "lastRun": "2026-12-29T18:01:39.561Z"
 }
