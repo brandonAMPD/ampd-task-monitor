@@ -280,20 +280,6 @@
       "completedAt": null,
       "firstSeenAt": "2026-08-03T19:43:08.410Z"
     },
-    "7ea5815f88b6fe580d23fd7040b44fcb": {
-      "task": "Review and consider implementing tools/features from Mike Bonn's LOS into ours",
-      "assignee_name": "Josh 'The Ninja' Morales",
-      "assignee_slack_mention": "@Josh 'The Ninja' Morales",
-      "assigned_date": "2026-08-05",
-      "due_date": "2026-09-30",
-      "message_ts": "1785957101.373709",
-      "source_message": "@Josh 'The Ninja' Morales review and consider implementing some fo the tools/features Mike Bonn has",
-      "assigneeId": "U07FVUF09T7",
-      "messageTs": "1785957101.373709",
-      "completed": true,
-      "completedAt": "2026-09-29T18:01:28.677Z",
-      "firstSeenAt": "2026-08-05T19:40:42.691Z"
-    },
     "a6aee7c1680693d572ae308b03a708d8": {
       "task": "Check FRD email notification issue for client bookings (e.g. Chad's booking not triggering alert)",
       "assignee_name": "Mark 'Morpheus' Manaog",
@@ -531,20 +517,6 @@
       "completed": false,
       "completedAt": null,
       "firstSeenAt": "2026-09-17T18:02:07.251Z"
-    },
-    "b6e945c1609eca13379c9a23de194d89": {
-      "task": "Schedule a time to work with Richard on the CRM demo update - taking a lead from A-Z format",
-      "assignee_name": "Josh 'The Ninja' Morales",
-      "assignee_slack_mention": "@Josh 'The Ninja' Morales",
-      "assigned_date": "2026-09-17",
-      "due_date": "2026-09-21",
-      "message_ts": "1789658605.022609",
-      "source_message": "@Josh 'The Ninja' Morales - please schedule a time to work with Richard on the CRM demo update - taking a lea",
-      "assigneeId": "U07FVUF09T7",
-      "messageTs": "1789658605.022609",
-      "completed": true,
-      "completedAt": "2026-09-29T18:02:02.401Z",
-      "firstSeenAt": "2026-09-17T18:02:07.379Z"
     },
     "d1cf24bd205c9976dfc38da02ba62d2c": {
       "task": "Ensure all public sales calendars have reminders set for ALL attendees",
@@ -13282,5 +13254,5 @@
     "1797887721.993019": true
   },
   "lastWeeklySummaryDate": "2026-W52",
-  "lastRun": "2026-12-28T18:02:26.246Z"
+  "lastRun": "2026-12-29T01:36:52.095Z"
 }
